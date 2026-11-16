@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 运行时生成（首次启动自动重建）
+backend/demo.db
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 临时产物目录
+tmp/
